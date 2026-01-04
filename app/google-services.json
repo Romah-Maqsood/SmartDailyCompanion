@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "184129107066",
+    "project_id": "smartdailycompanion",
+    "storage_bucket": "smartdailycompanion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:184129107066:android:dbdddd6b6e4f07e2dd77c3",
+        "android_client_info": {
+          "package_name": "com.example.smartdailycompanion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3hizX0ZXc4AyBpinDKuRE8ahBNULRofk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

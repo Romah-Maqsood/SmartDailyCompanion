@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Internet permissions for API calls -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Camera permissions -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+
+    <!-- Camera feature (optional) -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/smartdailycompanion_logo"
+        android:label="Smart Daily Companion"
+        android:theme="@style/Theme.SmartDailyCompanion"
+        android:supportsRtl="true"
+        android:roundIcon="@mipmap/smartdailycompanion_logo"
+        tools:ignore="GoogleAppIndexingWarning">
+
+        <!-- Splash Activity (Launcher) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login Activity -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait" />
+
+        <!-- Register Activity -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait" />
+
+        <!-- Home/Dashboard Activity -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Add Task Activity -->
+        <activity
+            android:name=".AddTaskActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+
+        <!-- Task List Activity -->
+        <activity
+            android:name=".TaskListActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait" />
+
+        <!-- Water Tracker Activity -->
+        <activity
+            android:name=".WaterTrackerActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait" />
+
+        <!-- Motivation Activity -->
+        <activity
+            android:name=".MotivationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait" />
+
+        <!-- Favorites Activity -->
+        <activity
+            android:name=".FavoritesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait" />
+
+        <!-- Settings Activity -->
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SmartDailyCompanion"
+            android:screenOrientation="portrait" />
+
+        <!-- Notification Receiver -->
+        <receiver
+            android:name=".NotificationReceiver"
+            android:exported="false" />
+
+
+
+    </application>
+
+</manifest>
